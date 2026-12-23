@@ -1,0 +1,141 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  VERIFIKATOR
+}
+enum StatusVerifikasi {
+  TERVERIFIKASI
+  MENUNGGU
+  DITOLAK
+}
+enum JenisLaporan {
+  USUL
+  SANGGAH
+}
+enum StatusLaporan {
+  BARU
+  DIPROSES
+  SELESAI
+  DITOLAK
+}
+
+model User {
+  id Int @id @default(autoincrement())
+  name String
+  email String @unique
+  passwordHash String
+  role Role
+  kecamatanId Int?
+  kecamatan Kecamatan? @relation(fields: [kecamatanId], references: [id])
+  keluarga KeluargaKPM[]
+  createdAt DateTime @default(now())
+}
+
+model Kecamatan {
+  id Int @id @default(autoincrement())
+  nama String @unique
+  latitude Float
+  longitude Float
+  users User[]
+  keluarga KeluargaKPM[]
+  laporan LaporanSanggah[]
+}
+
+model KeluargaKPM {
+  nomorKartuPKH String? @unique
+  statusKartu String @default("BELUM_AKTIF")
+  saldoPangan Int @default(0)
+  saldoPendidikan Int @default(0)
+  saldoKesehatan Int @default(0)
+  indikasiIntervensi Boolean @default(false)
+  audit AuditLog[]
+  transaksi TransaksiBansos[]
+  id Int @id @default(autoincrement())
+  nik String @unique
+  namaKepalaKeluarga String
+  alamat String
+  desa String
+  kecamatanId Int
+  kecamatan Kecamatan @relation(fields: [kecamatanId], references: [id])
+  penghasilanBulanan Int
+  jumlahTanggungan Int
+  skorHunian Int
+  skorPekerjaan Int
+  skorSanitasi Int
+  fotoRumahUrl String?
+  statusVerifikasi StatusVerifikasi @default(MENUNGGU)
+  catatanVerifikator String?
+  createdById Int
+  createdBy User @relation(fields: [createdById], references: [id])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([kecamatanId, statusVerifikasi])
+}
+
+model AuditLog {
+  id String @id @default(cuid())
+  kpmId Int
+  kpm KeluargaKPM @relation(fields: [kpmId], references: [id])
+  actorName String
+  actorRole String
+  aksi String
+  nilaiSebelum String
+  nilaiSesudah String
+  alasan String
+  isAnomali Boolean @default(false)
+  createdAt DateTime @default(now())
+  @@index([createdAt])
+  @@index([kpmId])
+}
+
+enum KategoriTransaksi {
+  PANGAN
+  PENDIDIKAN
+  KESEHATAN
+  TERLARANG_JUDOL
+  TARIK_TUNAI_TAK_WAJAR
+}
+enum StatusTransaksi {
+  DISETUJUI
+  DIBLOKIR
+}
+model TransaksiBansos {
+  id String @id @default(cuid())
+  kpmId Int
+  kpm KeluargaKPM @relation(fields: [kpmId], references: [id])
+  merchantName String
+  kategori KategoriTransaksi
+  nominal Int
+  status StatusTransaksi
+  alasanBlokir String?
+  createdAt DateTime @default(now())
+  @@index([createdAt])
+  @@index([kpmId])
+}
+
+model LaporanSanggah {
+  id Int @id @default(autoincrement())
+  kodeTiket String @unique
+  jenis JenisLaporan
+  nikTarget String
+  namaTarget String
+  kecamatanId Int
+  kecamatan Kecamatan @relation(fields: [kecamatanId], references: [id])
+  namaPelapor String
+  noHpPelapor String
+  alasan String
+  buktiFotoUrl String?
+  status StatusLaporan @default(BARU)
+  tanggapanAdmin String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([kecamatanId, status])
+}

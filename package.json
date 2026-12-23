@@ -1,0 +1,41 @@
+{
+  "name": "tepatbansos-dermayu",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "postinstall": "prisma generate",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "test:ranking": "tsx scripts/ranking.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5",
+    "@fontsource/ibm-plex-mono": "^5",
+    "@prisma/client": "^6",
+    "bcryptjs": "^3",
+    "jose": "^6",
+    "leaflet": "^1.9.4",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-leaflet": "^5",
+    "sharp": "^0.35.6",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/leaflet": "^1",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "postcss": "^8",
+    "prisma": "^6",
+    "tailwindcss": "^4",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

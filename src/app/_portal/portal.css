@@ -1,0 +1,39 @@
+@layer components {
+  .sheet { background:var(--bg-surface); border:1px solid var(--border-hairline); border-radius:10px; }
+  .portal h1 { font-size:clamp(1.65rem,4vw,2.25rem); line-height:1.2; letter-spacing:-.035em; font-weight:750; }
+  .kicker { font-size:.75rem; letter-spacing:.09em; text-transform:uppercase; color:var(--accent-bata-hover); font-weight:700; margin-bottom:10px; }
+  .portal label { min-width:0; display:block; font-size:.875rem; font-weight:600; }
+  .portal :is(input,select,textarea) {
+    display:block; width:100%; min-width:0; min-height:48px; margin-top:8px; padding:10px 12px;
+    background:var(--bg-paper); border:1px solid var(--border-strong); border-radius:6px;
+    font-size:1rem; font-weight:400;
+  }
+  .portal input::file-selector-button { cursor:pointer; font-weight:600; color:var(--brand-lumbung); margin-right:10px; }
+  .portal :is(input,textarea)::placeholder { color:var(--ink-secondary); font-size:.875rem; }
+  :is(.portal,header) :focus-visible { outline:2px solid var(--brand-lumbung); outline-offset:3px; }
+  :is(.portal,header) button { cursor:pointer; min-height:44px; }
+  .portal button:disabled { cursor:wait; opacity:.7; }
+  #menu a { display:flex; align-items:center; min-height:44px; }
+  #menu a:hover { color:var(--accent-bata-hover); }
+  .primary,.outline-btn { border-radius:6px; padding:10px 16px; font-weight:650; font-size:.925rem; text-align:center; justify-content:center; transition:background-color 150ms ease; }
+  .primary { min-height:48px; color:var(--bg-surface); background:var(--brand-lumbung); }
+  .primary:hover { background:var(--brand-lumbung-hover); }
+  .outline-btn { color:var(--brand-lumbung); border:1px solid var(--brand-lumbung); }
+  .outline-btn:hover,.switcher button:hover { background:var(--bg-subtle); }
+  .action { color:var(--accent-bata-hover); text-decoration:underline; text-underline-offset:3px; font-weight:600; }
+  .switcher button { padding:16px 8px; font-size:.9rem; font-weight:650; border-bottom:2px solid var(--border-hairline); color:var(--ink-secondary); }
+  .switcher [aria-pressed=true] { color:var(--brand-lumbung); border-color:currentColor; }
+  .portal [role=alert] { padding:8px 12px; color:var(--status-danger-text); border-left:2px solid var(--accent-bata); }
+  .danger { --signal:var(--accent-bata); }
+  .warn { --signal:var(--civic-wait); }
+  .ok { --signal:var(--brand-lumbung); }
+  .denied { --signal:var(--civic-denied); }
+  .stamp { display:inline-flex; align-items:center; gap:7px; color:var(--ink-primary); font-size:.825rem; font-weight:700; }
+  .stamp::before { content:""; width:6px; height:6px; flex:none; background:var(--signal,var(--ink-secondary)); }
+}
+.portal .district-map { width:100%; aspect-ratio:4/3; min-height:280px; max-height:440px; min-width:0; isolation:isolate; background:var(--bg-subtle); font-family:'Plus Jakarta Sans Variable',sans-serif; }
+.district-map :is(.leaflet-popup-content-wrapper,.leaflet-popup-tip,.leaflet-bar,.leaflet-control-attribution,.leaflet-bar a) { box-shadow:none; background:var(--bg-surface); color:var(--ink-primary); border-color:var(--border-hairline); }
+.district-map .leaflet-popup-content-wrapper { border-radius:8px; border:1px solid var(--border-hairline); }
+.portal .district-map a { color:var(--brand-lumbung); }
+.portal .district-map .leaflet-control-zoom a { width:44px; height:44px; line-height:44px; }
+.portal .district-map .leaflet-control-zoom a:hover { background:var(--bg-subtle); }

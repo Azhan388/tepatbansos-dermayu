@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --civic-wait: #9A6B16;
+  --civic-denied: #9B2226;
+  --map-ochre: #C88A1E;
+  --map-green: #2D6A4F;
+  /* Latar & Permukaan */
+  --bg-paper: #F6F4EF;           /* Latar utama halaman (Kertas Arsip Hangat) */
+  --bg-surface: #FFFFFF;         /* Kartu, tabel, modal, sidebar */
+  --bg-subtle: #EFECE4;          /* Header tabel, latar input, hover baris */
+  --border-hairline: #DDD8CE;    /* Garis tepi 1px utama */
+  --border-strong: #C5BEB1;      /* Garis fokus input / pembatas tegas */
+
+  /* Teks */
+  --ink-primary: #1C1B18;        /* Teks utama (Tinta Hangat) */
+  --ink-secondary: #5C5852;      /* Label, deskripsi, metadata */
+  --ink-muted: #847E75;          /* Placeholder & catatan kaki */
+
+  /* Brand & Aksen Indramayu */
+  --brand-lumbung: #1B4332;      /* Hijau Lumbung Tua (Tombol primer, navigasi aktif) */
+  --brand-lumbung-hover: #132E22;
+  --accent-bata: #B84A27;        /* Bata / Gedong Gincu (Sorotan data, aksi sekunder) */
+  --accent-bata-hover: #9A3B1E;
+
+  /* Semantik Status (Earthy & Muted — Hanya untuk Badge, Peta, Alert) */
+  --status-danger-text: #8C2D19;     /* Prioritas Utama / Miskin Ekstrem / Sanggah */
+  --status-danger-bg: #FBECE8;
+  --status-danger-border: #E8C2B8;
+
+  --status-warn-text: #7C4A03;       /* Perlu Verifikasi / Rentan */
+  --status-warn-bg: #FAF2DC;
+  --status-warn-border: #E6D19A;
+
+  --status-ok-text: #1B4D36;         /* Layak / Terverifikasi */
+  --status-ok-bg: #EAF4EE;
+  --status-ok-border: #BDD8C7;
+
+  --status-neutral-text: #4A4741;    /* Tidak Layak / Ditolak */
+  --status-neutral-bg: #EFEDE8;
+  --status-neutral-border: #D4D0C7;
+}
+
+/* Keep digits in mixed text (labels, validation, addresses) on the same grid. */
+@font-face {
+  font-family:'Plex Digits';
+  src:url('@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2') format('woff2');
+  unicode-range:U+0030-0039;
+  font-display:swap;
+}
+body {font-family:'Plex Digits','Plus Jakarta Sans Variable',sans-serif; font-variant-numeric:tabular-nums;}
+.font-mono {font-family:'IBM Plex Mono',monospace; font-variant-numeric:tabular-nums;}
+.portal { overflow-wrap:anywhere; }
+.portal .font-mono::placeholder { font-family:inherit; font-variant-numeric:tabular-nums; }
+
+@theme inline {
+  --color-*: initial;
+  --color-paper: var(--bg-paper);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-hairline: var(--border-hairline);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--ink-primary);
+  --color-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-lumbung: var(--brand-lumbung);
+  --color-brand-lumbung-hover: var(--brand-lumbung-hover);
+  --color-accent-bata: var(--accent-bata);
+  --color-accent-bata-hover: var(--accent-bata-hover);
+  --color-status-danger-text: var(--status-danger-text);
+  --color-status-danger-bg: var(--status-danger-bg);
+  --color-status-danger-border: var(--status-danger-border);
+  --color-status-warn-text: var(--status-warn-text);
+  --color-status-warn-bg: var(--status-warn-bg);
+  --color-status-warn-border: var(--status-warn-border);
+  --color-status-ok-text: var(--status-ok-text);
+  --color-status-ok-bg: var(--status-ok-bg);
+  --color-status-ok-border: var(--status-ok-border);
+  --color-status-neutral-text: var(--status-neutral-text);
+  --color-status-neutral-bg: var(--status-neutral-bg);
+  --color-status-neutral-border: var(--status-neutral-border);
+  --font-sans: "Plus Jakarta Sans Variable", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
