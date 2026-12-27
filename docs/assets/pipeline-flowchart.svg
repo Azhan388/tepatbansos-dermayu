@@ -1,117 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
-  <defs>
-    <marker id="paDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#163A2B"/>
-    </marker>
-    <marker id="paBata" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C85A32"/>
-    </marker>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Alur Pipeline End-to-End TepatBansos Dermayu">
+  <rect width="1200" height="430" rx="16" fill="#F5F2EB"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="428.5" rx="15.25" fill="none" stroke="#DDD7CB" stroke-width="1.5"/>
 
-  <rect x="0" y="0" width="1200" height="500" rx="22" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.5"/>
+  <text x="44" y="46" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#B84A27">PIPELINE END-TO-END  ·  8 TAHAP TERVERIFIKASI</text>
+  <text x="44" y="76" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#171614">Alur Data dari Pendataan Warga hingga Audit Publik 1-Klik</text>
 
-  <text x="44" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#C85A32" letter-spacing="1.4">PIPELINE END-TO-END</text>
-  <text x="44" y="72" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#16241E" letter-spacing="-0.6">Alur Data dari Pendataan Warga hingga Audit Publik 1-Klik</text>
-  <text x="44" y="96" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#4B5D55">Setiap tahap berjalan berurutan dan mengunci perubahan data ke rantai hash permanen.</text>
-
-  <!-- ROW 1: Steps 01 -> 04 -->
-  <g transform="translate(44, 128)">
-    <!-- Step 01 -->
-    <rect x="0" y="0" width="248" height="122" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.5"/>
-    <rect x="18" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="38" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">01</text>
-    <text x="68" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#6B7B74">INPUT &amp; PARTISIPASI</text>
-    <text x="18" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Survei &amp; Usul/Sanggah</text>
-    <text x="18" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Petugas input kondisi KK atau</text>
-    <text x="18" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">warga kirim tiket sanggah desa.</text>
-
-    <!-- Arrow 1->2 -->
-    <line x1="250" y1="61" x2="282" y2="61" stroke="#163A2B" stroke-width="2" marker-end="url(#paDark)"/>
-
-    <!-- Step 02 -->
-    <rect x="288" y="0" width="248" height="122" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.5"/>
-    <rect x="306" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="326" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">02</text>
-    <text x="356" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#6B7B74">SPK OTOMATIS</text>
-    <text x="306" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Skor SAW &amp; Desil 1-10</text>
-    <text x="306" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Hitung prioritas berbasis acuan</text>
-    <text x="306" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">BPS Indramayu Rp640.341/kapita.</text>
-
-    <!-- Arrow 2->3 -->
-    <line x1="538" y1="61" x2="570" y2="61" stroke="#163A2B" stroke-width="2" marker-end="url(#paDark)"/>
-
-    <!-- Step 03 -->
-    <rect x="576" y="0" width="248" height="122" rx="16" fill="#E8F1EC" stroke="#BBD1C5" stroke-width="1.5"/>
-    <rect x="594" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="614" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">03</text>
-    <text x="644" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#163A2B">VALIDASI MANUSIA</text>
-    <text x="594" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#163A2B">Verifikasi &amp; Anti-Kolusi</text>
-    <text x="594" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Admin/verifikator tinjau skor,</text>
-    <text x="594" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">deteksi anomali, setujui/tolak.</text>
-
-    <!-- Arrow 3->4 -->
-    <line x1="826" y1="61" x2="858" y2="61" stroke="#163A2B" stroke-width="2" marker-end="url(#paDark)"/>
-
-    <!-- Step 04 -->
-    <rect x="864" y="0" width="248" height="122" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.5"/>
-    <rect x="882" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="902" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">04</text>
-    <text x="932" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#6B7B74">PENYALURAN DANA</text>
-    <text x="882" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Kartu KKS 3 Kantong</text>
-    <text x="882" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Kuota terpisah Pangan, Sekolah,</text>
-    <text x="882" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">dan Kesehatan siap pakai.</text>
+  <g transform="translate(44, 108)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">01</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Survei &amp; Usul/Sanggah</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Petugas input kondisi rumah /</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">warga lapor via /sanggah.</text>
+  </g>
+  <line x1="304" y1="169" x2="324" y2="169" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="320,165 327,169 320,173" fill="#163A2B"/>
+  <g transform="translate(328, 108)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">02</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Skor SAW &amp; Desil 1-10</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Mesin menghitung skor &amp; desil</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">acuan BPS Rp640.341/bln.</text>
+  </g>
+  <line x1="588" y1="169" x2="608" y2="169" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="604,165 611,169 604,173" fill="#163A2B"/>
+  <g transform="translate(612, 108)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">03</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Verifikasi &amp; Anti-Kolusi</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Admin meninjau prioritas &amp; deteksi</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">anomali lonjakan skor.</text>
+  </g>
+  <line x1="872" y1="169" x2="892" y2="169" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="888,165 895,169 888,173" fill="#163A2B"/>
+  <g transform="translate(896, 108)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">04</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Kartu KKS 3 Kantong</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Saldo terkunci per kantong</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Pangan, Pendidikan, Kesehatan.</text>
   </g>
 
-  <!-- Smooth Vertical Elbow Connector Step 04 -> Step 05 (Right to Left flow clearly marked) -->
-  <path d="M 1032 250 L 1032 276 Q 1032 288 1020 288 L 180 288 Q 168 288 168 300 L 168 318" fill="none" stroke="#163A2B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#paDark)"/>
-  <rect x="468" y="275" width="264" height="24" rx="12" fill="#163A2B"/>
-  <text x="600" y="291" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#7FD6AE">LANJUT KE PENGAWASAN &amp; SEGEL</text>
+  <!-- Clean stepped connector from Step 04 down to Step 05 -->
+  <path d="M 1026 230 L 1026 254 L 174 254 L 174 274" fill="none" stroke="#163A2B" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <polygon points="170,270 178,270 174,278" fill="#163A2B"/>
 
-  <!-- ROW 2: Steps 05 -> 08 -->
-  <g transform="translate(44, 324)">
-    <!-- Step 05 -->
-    <rect x="0" y="0" width="248" height="122" rx="16" fill="#F9EBE5" stroke="#E7C1B2" stroke-width="1.5"/>
-    <rect x="18" y="16" width="40" height="24" rx="8" fill="#C85A32"/>
-    <text x="38" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">05</text>
-    <text x="68" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#C85A32">FILTER TRANSAKSI</text>
-    <text x="18" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#C85A32">Kasir QR &amp; 4 Gerbang</text>
-    <text x="18" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Cek saldo, MCC 6011/7995,</text>
-    <text x="18" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">QRIS &gt;25 km &amp; wajib bukti foto.</text>
-
-    <!-- Arrow 5->6 -->
-    <line x1="250" y1="61" x2="282" y2="61" stroke="#C85A32" stroke-width="2" marker-end="url(#paBata)"/>
-
-    <!-- Step 06 -->
-    <rect x="288" y="0" width="248" height="122" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.5"/>
-    <rect x="306" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="326" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">06</text>
-    <text x="356" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#6B7B74">JEJAK LOKAL</text>
-    <text x="306" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Rantai Hash SHA-256</text>
-    <text x="306" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Setiap aksi verifikasi &amp; buka NIK</text>
-    <text x="306" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">saling mengunci tanpa tulis PII.</text>
-
-    <!-- Arrow 6->7 -->
-    <line x1="538" y1="61" x2="570" y2="61" stroke="#C85A32" stroke-width="2" marker-end="url(#paBata)"/>
-
-    <!-- Step 07 -->
-    <rect x="576" y="0" width="248" height="122" rx="16" fill="#163A2B"/>
-    <rect x="594" y="16" width="40" height="24" rx="8" fill="#7FD6AE"/>
-    <text x="614" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#163A2B">07</text>
-    <text x="644" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#7FD6AE">BUKTI ON-CHAIN</text>
-    <text x="594" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#FAF8F3">Anchor Base Sepolia</text>
-    <text x="594" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CDE2D7">Kirim 32-byte Merkle Root ke</text>
-    <text x="594" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CDE2D7">jaringan publik via relayer server.</text>
-
-    <!-- Arrow 7->8 -->
-    <line x1="826" y1="61" x2="858" y2="61" stroke="#163A2B" stroke-width="2" marker-end="url(#paDark)"/>
-
-    <!-- Step 08 -->
-    <rect x="864" y="0" width="248" height="122" rx="16" fill="#E8F1EC" stroke="#BBD1C5" stroke-width="1.6"/>
-    <rect x="882" y="16" width="40" height="24" rx="8" fill="#163A2B"/>
-    <text x="902" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FAF8F3">08</text>
-    <text x="932" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#163A2B">AUDIT TERBUKA</text>
-    <text x="882" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#163A2B">Uji Publik 1-Klik</text>
-    <text x="882" y="83" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Siapa saja bisa cocokkan hash</text>
-    <text x="882" y="100" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">DB vs BaseScan tanpa login.</text>
+  <g transform="translate(44, 278)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">05</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Kasir QR &amp; 4 Gerbang</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Pindai QR HMAC di /kasir, validasi</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">4 gerbang &amp; bukti foto.</text>
+  </g>
+  <line x1="304" y1="339" x2="324" y2="339" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="320,335 327,339 320,343" fill="#163A2B"/>
+  <g transform="translate(328, 278)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">06</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Rantai Hash SHA-256</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Setiap aksi sensitif mengunci hash</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">lokal tanpa simpan PII.</text>
+  </g>
+  <line x1="588" y1="339" x2="608" y2="339" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="604,335 611,339 604,343" fill="#163A2B"/>
+  <g transform="translate(612, 278)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#163A2B"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">07</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Anchor Base Sepolia</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">Relayer mengirim 32-byte Merkle Root</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#57534C">ke Blok #76893574.</text>
+  </g>
+  <line x1="872" y1="339" x2="892" y2="339" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="888,335 895,339 888,343" fill="#163A2B"/>
+  <g transform="translate(896, 278)">
+    <rect x="0" y="0" width="260" height="122" rx="12" fill="#163A2B" stroke="#163A2B" stroke-width="1.2"/>
+    <rect x="16" y="16" width="32" height="24" rx="6" fill="#EC7346"/>
+    <text x="32" y="32" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5F2EB">08</text>
+    <text x="16" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#F5F2EB">Uji Publik 1-Klik</text>
+    <text x="16" y="86" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#B5C9BE">Siapa pun memverifikasi 31/31 blok</text>
+    <text x="16" y="103" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#B5C9BE">cocok tanpa login.</text>
   </g>
 </svg>

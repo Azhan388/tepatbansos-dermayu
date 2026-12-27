@@ -1,59 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Roadmap Pengembangan Nasional TepatBansos Dermayu">
   <defs>
-    <linearGradient id="bgRoad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#133326"/>
-      <stop offset="100%" stop-color="#1B4634"/>
-    </linearGradient>
-    <marker id="raMint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#7FD6AE"/>
-    </marker>
-    <marker id="raBata" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#E37C55"/>
-    </marker>
+    <pattern id="gridR" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#F5F2EB" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
   </defs>
+  <rect width="1200" height="360" rx="16" fill="#0D1A15"/>
+  <rect width="1200" height="360" rx="16" fill="url(#gridR)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="15.25" fill="none" stroke="#F5F2EB" stroke-opacity="0.12" stroke-width="1.5"/>
 
-  <rect x="0" y="0" width="1200" height="320" rx="22" fill="url(#bgRoad)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <text x="48" y="48" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#EC7346">POTENSI PENGEMBANGAN NASIONAL  ·  ARSITEKTUR MODULAR</text>
+  <text x="48" y="80" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#F5F2EB">Dimulai dari Indramayu, Disiapkan untuk Skala Nasional</text>
 
-  <text x="48" y="44" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#7FD6AE" letter-spacing="1.4">POTENSI PENGEMBANGAN</text>
-  <text x="48" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#FAF8F3" letter-spacing="-0.6">Dimulai dari <tspan fill="#7FD6AE">Indramayu</tspan>, Disiapkan untuk <tspan fill="#E37C55">Nasional</tspan></text>
+  <!-- Phase 1 (Active) -->
+  <g transform="translate(48, 114)">
+    <rect x="0" y="0" width="346" height="202" rx="12" fill="#163A2B" stroke="#4ADE80" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="22" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#4ADE80">FASE 01  ·  2026 (AKTIF)</text>
+    <text x="22" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" fill="#F5F2EB">Kabupaten Indramayu</text>
+    <line x1="22" y1="80" x2="324" y2="80" stroke="#F5F2EB" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="22" y="106" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#D5E2DB">Pilot penuh 31 kecamatan, skoring</text>
+    <text x="22" y="126" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#D5E2DB">DTSEN SAW, Kartu KKS 4 Gerbang,</text>
+    <text x="22" y="146" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#D5E2DB">dan audit publik Base Sepolia.</text>
+    <text x="22" y="182" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#9BB0A5">31 KECAMATAN  ·  LIVE PRODUKSI</text>
+  </g>
 
-  <!-- 3 Stage Cards -->
-  <g transform="translate(48, 102)">
-    <!-- Stage 1 -->
-    <rect x="0" y="0" width="338" height="176" rx="18" fill="#1E4B38" stroke="#7FD6AE" stroke-width="1.8"/>
-    <rect x="20" y="18" width="150" height="24" rx="12" fill="#7FD6AE"/>
-    <text x="95" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#163A2B">TAHAP 1 · PILOT AKTIF</text>
-    <text x="318" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#7FD6AE">2026</text>
-    <text x="20" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#FAF8F3">Kab. Indramayu</text>
-    <text x="20" y="99" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#DDEBE3">Implementasi penuh di 31 kecamatan</text>
-    <text x="20" y="118" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#DDEBE3">sebagai lokasi percontohan pertama.</text>
-    <text x="20" y="152" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#7FD6AE">31 Kec · DTSEN 2026 · Base Sepolia</text>
+  <line x1="394" y1="215" x2="420" y2="215" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="1.5"/>
+  <polygon points="416,211 424,215 416,219" fill="#F5F2EB" fill-opacity="0.6"/>
 
-    <!-- Connector 1 -> 2 -->
-    <line x1="342" y1="88" x2="376" y2="88" stroke="#7FD6AE" stroke-width="2" marker-end="url(#raMint)"/>
+  <!-- Phase 2 -->
+  <g transform="translate(426, 114)">
+    <rect x="0" y="0" width="346" height="202" rx="12" fill="#13251E" stroke="#F5F2EB" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="22" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#9BB0A5">FASE 02  ·  2027</text>
+    <text x="22" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" fill="#F5F2EB">Provinsi Jawa Barat</text>
+    <line x1="22" y1="80" x2="324" y2="80" stroke="#F5F2EB" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="22" y="106" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">Replikasi multi-tenant ke 27 kab/kota</text>
+    <text x="22" y="126" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">dengan koneksi API resmi Dukcapil,</text>
+    <text x="22" y="146" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">DTSEN Kemensos, dan jaringan QRIS.</text>
+    <text x="22" y="182" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#7D9488">27 KAB/KOTA  ·  INTEGRASI API</text>
+  </g>
 
-    <!-- Stage 2 -->
-    <rect x="383" y="0" width="338" height="176" rx="18" fill="#1A4232" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4"/>
-    <rect x="403" y="18" width="138" height="24" rx="12" fill="#2E5E4A"/>
-    <text x="472" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#FAF8F3">TAHAP 2 · PROVINSI</text>
-    <text x="701" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#CDE2D7">2027</text>
-    <text x="403" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#FAF8F3">Jawa Barat</text>
-    <text x="403" y="99" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#DDEBE3">Replikasi multi-tenant ke 27 kab/kota</text>
-    <text x="403" y="118" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#DDEBE3">serta integrasi API Dinsos dan Dukcapil.</text>
-    <text x="403" y="152" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#CDE2D7">27 Kab/Kota · Multi-Tenant · SSO</text>
+  <line x1="772" y1="215" x2="798" y2="215" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="1.5"/>
+  <polygon points="794,211 802,215 794,219" fill="#F5F2EB" fill-opacity="0.6"/>
 
-    <!-- Connector 2 -> 3 -->
-    <line x1="725" y1="88" x2="759" y2="88" stroke="#E37C55" stroke-width="2" marker-end="url(#raBata)"/>
-
-    <!-- Stage 3 -->
-    <rect x="766" y="0" width="338" height="176" rx="18" fill="#2B2E29" stroke="#E37C55" stroke-opacity="0.7" stroke-width="1.6"/>
-    <rect x="786" y="18" width="138" height="24" rx="12" fill="#C85A32"/>
-    <text x="855" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#FAF8F3">TAHAP 3 · NASIONAL</text>
-    <text x="1084" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#E37C55">2028+</text>
-    <text x="786" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#FAF8F3">514 Kab/Kota</text>
-    <text x="786" y="99" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#E6E1D9">Ekosistem audit publik bansos nasional</text>
-    <text x="786" y="118" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#E6E1D9">dengan standar lintas 38 provinsi.</text>
-    <text x="786" y="152" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#E37C55">38 Provinsi · Standar Nasional DTSEN</text>
+  <!-- Phase 3 -->
+  <g transform="translate(804, 114)">
+    <rect x="0" y="0" width="348" height="202" rx="12" fill="#13251E" stroke="#EC7346" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="22" y="32" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#EC7346">FASE 03  ·  2028+</text>
+    <text x="22" y="64" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="800" fill="#F5F2EB">514 Kab/Kota Nasional</text>
+    <line x1="22" y1="80" x2="326" y2="80" stroke="#F5F2EB" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="22" y="106" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">Standar audit publik lintas daerah</text>
+    <text x="22" y="126" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">terhubung switching Bank Himbara</text>
+    <text x="22" y="146" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B5C4BC">dan jangkar Base Mainnet terbuka.</text>
+    <text x="22" y="182" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#EC7346">SKALA NASIONAL  ·  OPEN AUDIT</text>
   </g>
 </svg>

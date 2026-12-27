@@ -1,77 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390">
-  <defs>
-    <marker id="fgDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#163A2B"/>
-    </marker>
-    <marker id="fgBata" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C85A32"/>
-    </marker>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="4 Gerbang Validasi Server Kartu KKS Digital">
+  <rect width="1200" height="390" rx="16" fill="#F5F2EB"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="15.25" fill="none" stroke="#DDD7CB" stroke-width="1.5"/>
 
-  <rect x="0" y="0" width="1200" height="390" rx="22" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.5"/>
+  <text x="44" y="46" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#B84A27">PROTEKSI TRANSAKSI KKS DIGITAL  ·  SRC/LIB/KARTU.TS</text>
+  <text x="44" y="76" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#171614">4 Gerbang Validasi Server untuk Mencegah Tarik Tunai &amp; Judi Online</text>
+  <text x="44" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#57534C">Setiap permintaan debet di Kasir Merchant (/kasir) maupun Uji Switch Sandbox wajib lolos 4 pemeriksaan berurutan.</text>
 
-  <!-- Header -->
-  <text x="44" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#C85A32" letter-spacing="1.4">PROTEKSI TRANSAKSI KKS DIGITAL</text>
-  <text x="44" y="72" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#16241E" letter-spacing="-0.6">4 Gerbang Validasi Server untuk Mencegah Tarik Tunai &amp; Judi Online</text>
-  <text x="44" y="96" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#4B5D55">Setiap transaksi di Kasir Merchant (/kasir) maupun Uji Switch Sandbox wajib lolos 4 gerbang berurutan.</text>
-
-  <!-- 4 Gate Cards -->
+  <!-- Gate 1 -->
   <g transform="translate(44, 124)">
-    <!-- Gate 1 -->
-    <rect x="0" y="0" width="256" height="162" rx="16" fill="#FFFFFF" stroke="#BBD1C5" stroke-width="1.5"/>
-    <rect x="18" y="18" width="92" height="24" rx="12" fill="#E8F1EC"/>
-    <text x="64" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#163A2B">GERBANG 1</text>
-    <text x="18" y="68" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Status &amp; Plafon</text>
-    <text x="18" y="92" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Tolak debet jika kartu</text>
-    <text x="18" y="110" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">dibekukan atau saldo kantong</text>
-    <text x="18" y="128" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Pangan/Sekolah/Sehat kurang.</text>
-    <rect x="18" y="140" width="220" height="4" rx="2" fill="#163A2B" fill-opacity="0.16"/>
-
-    <line x1="258" y1="81" x2="280" y2="81" stroke="#163A2B" stroke-width="2" marker-end="url(#fgDark)"/>
-
-    <!-- Gate 2 -->
-    <rect x="286" y="0" width="256" height="162" rx="16" fill="#F9EBE5" stroke="#E7C1B2" stroke-width="1.6"/>
-    <rect x="304" y="18" width="92" height="24" rx="12" fill="#C85A32"/>
-    <text x="350" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FAF8F3">GERBANG 2</text>
-    <text x="304" y="68" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#C85A32">Whitelist MCC</text>
-    <text x="304" y="92" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Hanya MCC 5411, 5942, 5912</text>
-    <text x="304" y="110" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">di merchant resmi Dinas.</text>
-    <text x="304" y="128" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#C85A32">Blokir MCC 6011 &amp; 7995.</text>
-    <rect x="304" y="140" width="220" height="4" rx="2" fill="#C85A32" fill-opacity="0.25"/>
-
-    <line x1="544" y1="81" x2="566" y2="81" stroke="#C85A32" stroke-width="2" marker-end="url(#fgBata)"/>
-
-    <!-- Gate 3 -->
-    <rect x="572" y="0" width="256" height="162" rx="16" fill="#FFFFFF" stroke="#BBD1C5" stroke-width="1.5"/>
-    <rect x="590" y="18" width="92" height="24" rx="12" fill="#E8F1EC"/>
-    <text x="636" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#163A2B">GERBANG 3</text>
-    <text x="590" y="68" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">Geofencing 25 km</text>
-    <text x="590" y="92" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">Hitung jarak Haversine dari</text>
-    <text x="590" y="110" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">domisili KPM. Menangkap QRIS</text>
-    <text x="590" y="128" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#4B5D55">penyamaran toko lintas kota.</text>
-    <rect x="590" y="140" width="220" height="4" rx="2" fill="#163A2B" fill-opacity="0.16"/>
-
-    <line x1="830" y1="81" x2="852" y2="81" stroke="#163A2B" stroke-width="2" marker-end="url(#fgDark)"/>
-
-    <!-- Gate 4 -->
-    <rect x="858" y="0" width="254" height="162" rx="16" fill="#163A2B"/>
-    <rect x="876" y="18" width="92" height="24" rx="12" fill="#255943"/>
-    <text x="922" y="34" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#7FD6AE">GERBANG 4</text>
-    <text x="876" y="68" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#FAF8F3">Velocity &amp; Split</text>
-    <text x="876" y="92" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CDE2D7">Deteksi percobaan ditolak</text>
-    <text x="876" y="110" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CDE2D7">atau pecah nominal berulang</text>
-    <text x="876" y="128" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#7FD6AE">dalam jendela 10 menit.</text>
-    <rect x="876" y="140" width="218" height="4" rx="2" fill="#7FD6AE" fill-opacity="0.4"/>
+    <rect x="0" y="0" width="260" height="176" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#57534C">GERBANG 01</text>
+    <text x="20" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#171614">Status &amp; Plafon</text>
+    <line x1="20" y1="74" x2="240" y2="74" stroke="#EDE9DF" stroke-width="1"/>
+    <text x="20" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">Menolak debet jika kartu</text>
+    <text x="20" y="116" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">dibekukan atau saldo kantong</text>
+    <text x="20" y="134" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">Pangan/Sekolah/Sehat kurang.</text>
+    <text x="20" y="160" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#163A2B">3 KANTONG TERKUNCI</text>
   </g>
 
-  <!-- Footer bar -->
-  <g transform="translate(44, 310)">
-    <rect x="0" y="0" width="1112" height="48" rx="12" fill="#E8F1EC" stroke="#BBD1C5" stroke-width="1.2"/>
-    <circle cx="24" cy="24" r="5" fill="#163A2B"/>
-    <text x="38" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#163A2B">Mode Live (/kasir):</text>
-    <text x="164" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4B5D55">Debet kantong + wajib unggah bukti foto.</text>
-    <circle cx="468" cy="24" r="5" fill="#C85A32"/>
-    <text x="482" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#C85A32">Mode Uji Switch Sandbox:</text>
-    <text x="646" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4B5D55">Dry-run aman, tanpa mutasi saldo maupun segel on-chain.</text>
+  <line x1="304" y1="212" x2="324" y2="212" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="320,208 327,212 320,216" fill="#163A2B"/>
+
+  <!-- Gate 2 (Focal Anti-Judol Gate in Deep Forest Obsidian #0D1A15 + Terracotta Accent) -->
+  <g transform="translate(328, 124)">
+    <rect x="0" y="0" width="260" height="176" rx="12" fill="#0D1A15" stroke="#163A2B" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#EC7346">GERBANG 02  ·  BLOKIR KERAS</text>
+    <text x="20" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#F5F2EB">Whitelist MCC Resmi</text>
+    <line x1="20" y1="74" x2="240" y2="74" stroke="#F5F2EB" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="20" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#C4D1CA">Hanya izinkan 5411, 5942,</text>
+    <text x="20" y="116" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#C4D1CA">5912 pada merchant terdaftar.</text>
+    <text x="20" y="134" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#F5F2EB">Blokir ATM 6011 &amp; Judol 7995.</text>
+    <text x="20" y="160" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#EC7346">AUTO-FREEZE LIVE</text>
   </g>
+
+  <line x1="588" y1="212" x2="608" y2="212" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="604,208 611,212 604,216" fill="#163A2B"/>
+
+  <!-- Gate 3 -->
+  <g transform="translate(612, 124)">
+    <rect x="0" y="0" width="260" height="176" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#57534C">GERBANG 03</text>
+    <text x="20" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#171614">Geofencing 25 km</text>
+    <line x1="20" y1="74" x2="240" y2="74" stroke="#EDE9DF" stroke-width="1"/>
+    <text x="20" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">Hitung jarak Haversine antara</text>
+    <text x="20" y="116" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">koordinat terminal/QRIS dan</text>
+    <text x="20" y="134" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">kecamatan domisili penerima.</text>
+    <text x="20" y="160" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#163A2B">CEGAH QRIS LINTAS KOTA</text>
+  </g>
+
+  <line x1="872" y1="212" x2="892" y2="212" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="888,208 895,212 888,216" fill="#163A2B"/>
+
+  <!-- Gate 4 -->
+  <g transform="translate(896, 124)">
+    <rect x="0" y="0" width="260" height="176" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#57534C">GERBANG 04</text>
+    <text x="20" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#171614">Velocity &amp; Split</text>
+    <line x1="20" y1="74" x2="240" y2="74" stroke="#EDE9DF" stroke-width="1"/>
+    <text x="20" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">Mendeteksi percobaan ditolak</text>
+    <text x="20" y="116" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">berulang atau pecah nominal</text>
+    <text x="20" y="134" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C">mencurigakan dalam 10 menit.</text>
+    <text x="20" y="160" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#163A2B">DETEKSI ANOMALI 10 MENIT</text>
+  </g>
+
+  <!-- Clean Architectural Footer Bar -->
+  <line x1="44" y1="326" x2="1156" y2="326" stroke="#DDD7CB" stroke-width="1"/>
+  <circle cx="54" cy="354" r="4" fill="#163A2B"/>
+  <text x="66" y="358" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C"><tspan font-weight="700" fill="#171614">Mode Live (/kasir):</tspan> Debet kantong resmi + wajib unggah bukti foto serah-terima.</text>
+  <circle cx="584" cy="354" r="4" fill="#B84A27"/>
+  <text x="596" y="358" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#57534C"><tspan font-weight="700" fill="#171614">Uji Switch Sandbox:</tspan> Dry-run aman untuk juri tanpa mutasi saldo maupun segel audit.</text>
 </svg>

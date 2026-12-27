@@ -1,158 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690">
-  <defs>
-    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#163A2B"/>
-    </marker>
-    <marker id="arrBata" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#C85A32"/>
-    </marker>
-  </defs>
-
-  <!-- Canvas -->
-  <rect x="0" y="0" width="1200" height="690" rx="22" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Diagram Arsitektur Sistem 4 Lapisan TepatBansos Dermayu">
+  <!-- Warm Paper Editorial Canvas -->
+  <rect width="1200" height="660" rx="16" fill="#F5F2EB"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="658.5" rx="15.25" fill="none" stroke="#DDD7CB" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="44" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#C85A32" letter-spacing="1.4">ARSITEKTUR SISTEM</text>
-  <text x="44" y="72" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#16241E" letter-spacing="-0.6">Lapisan Aplikasi, Keamanan, Mesin Keputusan, dan Integrasi Data</text>
-  <text x="44" y="96" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#4B5D55">Seluruh perhitungan skor, masking NIK, kontrol akses, dan pencatatan audit dijalankan penuh di sisi server.</text>
+  <text x="44" y="46" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#B84A27">ARSITEKTUR SISTEM  ·  NEXT.JS 16 APP ROUTER</text>
+  <text x="44" y="76" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#171614">Empat Lapisan Aplikasi, Keamanan, Mesin Keputusan, dan Audit</text>
+  <text x="44" y="98" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#57534C">Seluruh perhitungan SAW, validasi 4 gerbang kartu, penyamaran NIK, dan pencatatan audit dijalankan penuh di sisi server.</text>
 
   <!-- Legend top right -->
-  <g transform="translate(888, 32)">
-    <rect x="0" y="0" width="268" height="34" rx="17" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.2"/>
-    <circle cx="18" cy="17" r="5" fill="#163A2B"/>
-    <text x="30" y="21" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#4B5D55">Alur Data Utama</text>
-    <circle cx="148" cy="17" r="5" fill="#C85A32"/>
-    <text x="160" y="21" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#4B5D55">Segel Kriptografi</text>
+  <g transform="translate(888, 56)">
+    <rect x="0" y="0" width="268" height="32" rx="8" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1"/>
+    <circle cx="18" cy="16" r="4" fill="#163A2B"/>
+    <text x="29" y="20" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#171614">Alur Server Utama</text>
+    <circle cx="154" cy="16" r="4" fill="#B84A27"/>
+    <text x="165" y="20" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#171614">Segel Kriptografi</text>
   </g>
 
-  <!-- TIER 1: CLIENT LAYER (5 Roles) -->
+  <!-- LAYER 01: KLIEN &amp; PERAN -->
   <g transform="translate(44, 122)">
-    <rect x="0" y="0" width="1112" height="104" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.4"/>
-    <rect x="16" y="14" width="128" height="22" rx="11" fill="#E8F1EC"/>
-    <text x="80" y="29" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#163A2B">1. KLIEN &amp; PERAN</text>
+    <rect x="0" y="0" width="1112" height="106" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="14" y="14" width="114" height="78" rx="8" fill="#EDE9DF"/>
+    <text x="26" y="38" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#B84A27">LAPISAN 01</text>
+    <text x="26" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Klien &amp; Peran</text>
+    <text x="26" y="76" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#57534C">360px - 1440px</text>
 
     <!-- 5 Role Cards -->
-    <g transform="translate(158, 16)">
-      <rect x="0" y="0" width="176" height="72" rx="12" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.2"/>
-      <text x="13" y="25" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#16241E">Portal Warga</text>
-      <text x="13" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Cek NIK, peta 31 kec,</text>
-      <text x="13" y="58" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">tiket sanggah &amp; Aa+</text>
+    <g transform="translate(142, 14)">
+      <rect x="0" y="0" width="182" height="78" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="12" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">Portal Warga</text>
+      <text x="12" y="44" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Cek status, peta 31 kec,</text>
+      <text x="12" y="60" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">usul sanggah &amp; mode Aa+</text>
 
-      <rect x="190" y="0" width="176" height="72" rx="12" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.2"/>
-      <text x="203" y="25" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#16241E">Verifikator</text>
-      <text x="203" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Survei KK lapangan,</text>
-      <text x="203" y="58" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">update kondisi rumah</text>
+      <rect x="193" y="0" width="182" height="78" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="205" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">Verifikator Desa</text>
+      <text x="205" y="44" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Survei lapangan mobile,</text>
+      <text x="205" y="60" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">foto rumah &amp; skor SAW</text>
 
-      <rect x="380" y="0" width="176" height="72" rx="12" fill="#FAF8F3" stroke="#DDD6C8" stroke-width="1.2"/>
-      <text x="393" y="25" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#16241E">Kasir Merchant</text>
-      <text x="393" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Pindai QR KKS (/kasir)</text>
-      <text x="393" y="58" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">&amp; wajib bukti foto</text>
+      <rect x="386" y="0" width="182" height="78" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="398" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">Kasir Merchant</text>
+      <text x="398" y="44" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Pindai QR KKS (/kasir)</text>
+      <text x="398" y="60" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">&amp; wajib bukti foto struk</text>
 
-      <rect x="570" y="0" width="178" height="72" rx="12" fill="#E8F1EC" stroke="#BBD1C5" stroke-width="1.4"/>
-      <text x="583" y="25" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#163A2B">Admin Dinsos</text>
-      <text x="583" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Command Center, KKS,</text>
-      <text x="583" y="58" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Policy Lab, Excel (.xlsx)</text>
+      <rect x="579" y="0" width="182" height="78" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="591" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">Admin Dinsos</text>
+      <text x="591" y="44" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Command Center, Policy</text>
+      <text x="591" y="60" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Lab SAW, KKS, Excel .xlsx</text>
 
-      <rect x="762" y="0" width="176" height="72" rx="12" fill="#F9EBE5" stroke="#E7C1B2" stroke-width="1.4"/>
-      <text x="775" y="25" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#C85A32">Auditor Publik</text>
-      <text x="775" y="43" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">Verifikasi 1-klik Merkle</text>
-      <text x="775" y="58" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#4B5D55">vs Base Sepolia</text>
+      <rect x="772" y="0" width="182" height="78" rx="8" fill="#FAF8F4" stroke="#B84A27" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="784" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#B84A27">Auditor Publik</text>
+      <text x="784" y="44" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Uji cocok 1-klik Merkle</text>
+      <text x="784" y="60" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Root lokal vs Base Sepolia</text>
     </g>
   </g>
 
-  <!-- Connector Tier 1 -> Tier 2 -->
-  <line x1="600" y1="226" x2="600" y2="254" stroke="#163A2B" stroke-width="2" marker-end="url(#arrDark)"/>
-  <rect x="614" y="230" width="152" height="19" rx="9" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1"/>
-  <text x="690" y="243" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#4B5D55">HTTPS + Edge Cache</text>
+  <!-- Connector 1->2 -->
+  <line x1="600" y1="228" x2="600" y2="254" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="595,248 605,248 600,256" fill="#163A2B"/>
+  <rect x="524" y="232" width="152" height="18" rx="4" fill="#F5F2EB"/>
+  <text x="600" y="244" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#57534C">HTTPS · COOKIE HTTPONLY</text>
 
-  <!-- TIER 2: ROUTING & SECURITY GATEWAY -->
+  <!-- LAYER 02: API &amp; KEAMANAN (Deep Forest Emerald Primary Band) -->
   <g transform="translate(44, 258)">
-    <rect x="0" y="0" width="1112" height="96" rx="16" fill="#163A2B"/>
-    <rect x="16" y="14" width="154" height="22" rx="11" fill="#255943"/>
-    <text x="93" y="29" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#7FD6AE">2. APP &amp; KEAMANAN</text>
-    <text x="16" y="56" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FAF8F3">Next.js 16 App Router</text>
-    <text x="16" y="75" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#CDE2D7">TypeScript 5 · Vercel Edge</text>
+    <rect x="0" y="0" width="1112" height="108" rx="12" fill="#163A2B"/>
+    <rect x="14" y="14" width="114" height="80" rx="8" fill="#0F291E"/>
+    <text x="26" y="38" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#EC7346">LAPISAN 02</text>
+    <text x="26" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#F5F2EB">Keamanan</text>
+    <text x="26" y="76" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#9BB0A5">App Router API</text>
 
-    <g transform="translate(206, 16)">
-      <rect x="0" y="0" width="214" height="64" rx="12" fill="#1F4D3A" stroke="#7FD6AE" stroke-opacity="0.35" stroke-width="1.2"/>
-      <text x="14" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FAF8F3">JWT + Sesi Revocable</text>
-      <text x="14" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#CDE2D7">jose · bcryptjs · HttpOnly</text>
-      <text x="14" y="55" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.6" fill="#7FD6AE">RBAC: ADMIN / VERIF / KASIR</text>
+    <g transform="translate(142, 14)">
+      <rect x="0" y="0" width="228" height="80" rx="8" fill="#1D4836" stroke="#F5F2EB" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="14" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F5F2EB">JWT &amp; Sesi Revocable</text>
+      <text x="14" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#B5C9BE">jose · bcryptjs · UserSession</text>
+      <text x="14" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#95B0A2">RBAC: ADMIN / VERIF / KASIR</text>
 
-      <rect x="228" y="0" width="214" height="64" rx="12" fill="#1F4D3A" stroke="#7FD6AE" stroke-opacity="0.35" stroke-width="1.2"/>
-      <text x="242" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FAF8F3">Rate Limit &amp; Lockout</text>
-      <text x="242" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#CDE2D7">RateLimitBucket (DB)</text>
-      <text x="242" y="55" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#7FD6AE">Anti Brute-Force Login</text>
+      <rect x="242" y="0" width="228" height="80" rx="8" fill="#1D4836" stroke="#F5F2EB" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="256" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F5F2EB">Rate Limit &amp; Lockout</text>
+      <text x="256" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#B5C9BE">RateLimitBucket (PostgreSQL)</text>
+      <text x="256" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#95B0A2">Anti brute-force &amp; spam API</text>
 
-      <rect x="456" y="0" width="214" height="64" rx="12" fill="#1F4D3A" stroke="#7FD6AE" stroke-opacity="0.35" stroke-width="1.2"/>
-      <text x="470" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FAF8F3">Validasi Ketat &amp; Header</text>
-      <text x="470" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#CDE2D7">Zod 4 Schema Allowlist</text>
-      <text x="470" y="55" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#7FD6AE">CSP · HSTS · Upload Auth</text>
+      <rect x="484" y="0" width="228" height="80" rx="8" fill="#1D4836" stroke="#F5F2EB" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="498" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F5F2EB">Validasi &amp; 6 Header HTTP</text>
+      <text x="498" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#B5C9BE">Zod 4 Allowlist · CSP · HSTS</text>
+      <text x="498" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#95B0A2">X-Frame DENY · Upload Auth</text>
 
-      <rect x="684" y="0" width="206" height="64" rx="12" fill="#1F4D3A" stroke="#E37C55" stroke-opacity="0.55" stroke-width="1.2"/>
-      <text x="698" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FAF8F3">Masking NIK Otomatis</text>
-      <text x="698" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#F2D7CE">321208*******0001</text>
-      <text x="698" y="55" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#E37C55">Jejak Wajib Buka NIK</text>
+      <rect x="726" y="0" width="228" height="80" rx="8" fill="#1D4836" stroke="#F5F2EB" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="740" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F5F2EB">Masking NIK UU PDP</text>
+      <text x="740" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#B5C9BE">321208******0001</text>
+      <text x="740" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#95B0A2">Buka NIK wajib alasan &amp; log</text>
     </g>
   </g>
 
-  <!-- Connector Tier 2 -> Tier 3 -->
-  <line x1="220" y1="354" x2="220" y2="386" stroke="#163A2B" stroke-width="2" marker-end="url(#arrDark)"/>
-  <line x1="474" y1="354" x2="474" y2="386" stroke="#163A2B" stroke-width="2" marker-end="url(#arrDark)"/>
-  <line x1="728" y1="354" x2="728" y2="386" stroke="#163A2B" stroke-width="2" marker-end="url(#arrDark)"/>
-  <line x1="982" y1="354" x2="982" y2="386" stroke="#C85A32" stroke-width="2" marker-end="url(#arrBata)"/>
+  <!-- Connector 2->3 -->
+  <line x1="600" y1="366" x2="600" y2="390" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="595,384 605,384 600,392" fill="#163A2B"/>
 
-  <!-- TIER 3: 4 CORE ENGINES -->
-  <g transform="translate(44, 390)">
-    <rect x="0" y="0" width="1112" height="126" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.4"/>
-    <rect x="16" y="12" width="166" height="22" rx="11" fill="#F1EDE3"/>
-    <text x="99" y="27" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#4B5D55">3. MESIN LOGIKA INTI</text>
+  <!-- LAYER 03: MESIN LOGIKA INTI -->
+  <g transform="translate(44, 394)">
+    <rect x="0" y="0" width="1112" height="108" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="14" y="14" width="114" height="80" rx="8" fill="#EDE9DF"/>
+    <text x="26" y="38" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#B84A27">LAPISAN 03</text>
+    <text x="26" y="58" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Mesin Inti</text>
+    <text x="26" y="76" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#57534C">src/lib/*.ts</text>
 
-    <g transform="translate(16, 42)">
-      <rect x="0" y="0" width="258" height="72" rx="12" fill="#FAF8F3" stroke="#BBD1C5" stroke-width="1.4"/>
-      <text x="14" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#163A2B">SPK SAW &amp; DTSEN 2026</text>
-      <text x="14" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#6B7B74">src/lib/saw.ts · dtsen.ts</text>
-      <text x="14" y="59" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">Skor kelayakan + Desil 1-10 BPS</text>
+    <g transform="translate(142, 14)">
+      <rect x="0" y="0" width="228" height="80" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="14" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#171614">SPK SAW &amp; DTSEN 2026</text>
+      <text x="14" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#163A2B">saw.ts · dtsen.ts</text>
+      <text x="14" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Kalibrasi Desil 1-10 BPS</text>
 
-      <rect x="274" y="0" width="258" height="72" rx="12" fill="#FAF8F3" stroke="#BBD1C5" stroke-width="1.4"/>
-      <text x="288" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#163A2B">Deteksi Anomali Survei</text>
-      <text x="288" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#6B7B74">src/lib/pengawasan.ts</text>
-      <text x="288" y="59" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">Drift nilai &amp; pencegahan kolusi</text>
+      <rect x="242" y="0" width="228" height="80" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="256" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#171614">Deteksi Anomali Survei</text>
+      <text x="256" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#163A2B">pengawasan.ts</text>
+      <text x="256" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Drift nilai &amp; cegah kolusi</text>
 
-      <rect x="548" y="0" width="258" height="72" rx="12" fill="#FAF8F3" stroke="#BBD1C5" stroke-width="1.4"/>
-      <text x="562" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#163A2B">Kartu KKS 4 Gerbang</text>
-      <text x="562" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#6B7B74">src/lib/kartu.ts · qr-token.ts</text>
-      <text x="562" y="59" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">Saldo, MCC, Geo 25 km, Velocity</text>
+      <rect x="484" y="0" width="228" height="80" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="498" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#171614">Kartu KKS 4 Gerbang</text>
+      <text x="498" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#163A2B">kartu.ts · qr-token.ts</text>
+      <text x="498" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Plafon, MCC, Geo 25km, Vel</text>
 
-      <rect x="822" y="0" width="258" height="72" rx="12" fill="#F9EBE5" stroke="#E7C1B2" stroke-width="1.4"/>
-      <text x="836" y="24" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#C85A32">Ledger SHA-256 &amp; Merkle</text>
-      <text x="836" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#C85A32">src/lib/ledger.ts · web3-anchor.ts</text>
-      <text x="836" y="59" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">Rantai hash tanpa PII + viem</text>
+      <rect x="726" y="0" width="228" height="80" rx="8" fill="#FAF8F4" stroke="#B84A27" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="740" y="24" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#B84A27">Ledger SHA-256 &amp; Merkle</text>
+      <text x="740" y="45" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#57534C">ledger.ts · web3-anchor.ts</text>
+      <text x="740" y="63" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">Rantai hash 0 PII via viem</text>
     </g>
   </g>
 
-  <!-- Connector Tier 3 -> Tier 4 -->
-  <line x1="380" y1="516" x2="380" y2="548" stroke="#163A2B" stroke-width="2" marker-end="url(#arrDark)"/>
-  <line x1="948" y1="516" x2="948" y2="548" stroke="#C85A32" stroke-width="2" marker-end="url(#arrBata)"/>
+  <!-- Connector 3->4 -->
+  <line x1="600" y1="502" x2="600" y2="526" stroke="#163A2B" stroke-width="1.5"/>
+  <polygon points="595,520 605,520 600,528" fill="#163A2B"/>
 
-  <!-- TIER 4: DATA & EXTERNAL INFRA -->
-  <g transform="translate(44, 552)">
-    <rect x="0" y="0" width="490" height="104" rx="16" fill="#E8F1EC" stroke="#BBD1C5" stroke-width="1.6"/>
-    <text x="22" y="28" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#163A2B" letter-spacing="0.8">4A. PENYIMPANAN DATA (PRISMA 6 + POSTGRESQL)</text>
-    <text x="22" y="52" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="800" fill="#16241E">10 Tabel Relasional Terindeks</text>
-    <text x="22" y="74" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#4B5D55">User · UserSession · LoginAttempt · RateLimitBucket · Kecamatan</text>
-    <text x="22" y="90" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#4B5D55">KeluargaKPM · TransaksiBansos · LaporanSanggah · AuditLog · OnChainAnchor</text>
+  <!-- LAYER 04: DATA &amp; INFRASTRUKTUR -->
+  <g transform="translate(44, 530)">
+    <rect x="0" y="0" width="1112" height="96" rx="12" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="1.2"/>
+    <rect x="14" y="12" width="114" height="72" rx="8" fill="#EDE9DF"/>
+    <text x="26" y="34" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#B84A27">LAPISAN 04</text>
+    <text x="26" y="54" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#171614">Data &amp; Web3</text>
+    <text x="26" y="72" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#57534C">Persistensi</text>
 
-    <rect x="510" y="0" width="276" height="104" rx="16" fill="#FFFFFF" stroke="#DDD6C8" stroke-width="1.4"/>
-    <text x="530" y="28" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#6B7B74" letter-spacing="0.8">4B. EKSPOR &amp; GEOSPASIAL</text>
-    <text x="530" y="52" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#16241E">Peta &amp; Dokumen Resmi</text>
-    <text x="530" y="73" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">Leaflet + CartoDB Positron</text>
-    <text x="530" y="90" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4B5D55">ExcelJS (.xlsx 2 Sheet Rapi)</text>
+    <g transform="translate(142, 12)">
+      <rect x="0" y="0" width="380" height="72" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="14" y="23" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#163A2B">4A · POSTGRESQL + PRISMA 6</text>
+      <text x="14" y="42" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">10 Model Relasional Terindeks</text>
+      <text x="14" y="59" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#57534C">Keluarga · KartuBansos · Transaksi · AuditLog</text>
 
-    <rect x="806" y="0" width="306" height="104" rx="16" fill="#F9EBE5" stroke="#E7C1B2" stroke-width="1.6"/>
-    <text x="826" y="28" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" fill="#C85A32" letter-spacing="0.8">4C. BLOCKCHAIN PUBLIK (LIVE)</text>
-    <text x="826" y="52" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#C85A32">Base Sepolia (Chain 84532)</text>
-    <text x="826" y="73" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#4B5D55">Hanya 32-byte Merkle Root (0 NIK)</text>
-    <text x="826" y="90" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#16241E">Blok #76893574 · 31/31 Valid</text>
+      <rect x="394" y="0" width="268" height="72" rx="8" fill="#FAF8F4" stroke="#DDD7CB" stroke-width="1"/>
+      <text x="408" y="23" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#163A2B">4B · GIS &amp; EKSPOR</text>
+      <text x="408" y="42" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#171614">Peta Leaflet &amp; ExcelJS</text>
+      <text x="408" y="59" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#57534C">CartoDB Positron · .xlsx 2 Sheet</text>
+
+      <rect x="676" y="0" width="278" height="72" rx="8" fill="#0D1A15"/>
+      <text x="690" y="23" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#EC7346">4C · BLOCKCHAIN PUBLIK (LIVE)</text>
+      <text x="690" y="42" font-family="'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#F5F2EB">Base Sepolia (Chain 84532)</text>
+      <text x="690" y="59" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#9BB0A5">Blok #76893574 · 31/31 Valid</text>
+    </g>
   </g>
 </svg>
