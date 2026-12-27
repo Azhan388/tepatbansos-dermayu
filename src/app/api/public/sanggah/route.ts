@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { ApiError, json, query, route } from '@/lib/api';
 import { foto, nama, nik } from '@/lib/kpm';
 import { prisma } from '@/lib/prisma';
+import { enforcePersistentRateLimit } from '@/lib/ratelimit';
 
 const laporan = z.strictObject({
   jenis: z.enum(JenisLaporan), nikTarget: nik, namaTarget: nama, kecamatanId: z.int32().positive(),
@@ -16,6 +17,7 @@ const select = { kodeTiket: true, jenis: true, status: true, tanggapanAdmin: tru
 export const dynamic = 'force-dynamic';
 
 export const POST = route(async (req: Request) => {
+  await enforcePersistentRateLimit(req, 'public_sanggah', 5, 10 * 60_000, 'Batas pengiriman laporan tercapai. Coba lagi 10 menit lagi.');
   const input = laporan.parse(await json(req, 3 * 1024 * 1024));
   for (let i = 0; i < 6; i++) {
     const suffix = randomInt(36 ** 4).toString(36).toUpperCase().padStart(4, '0');
@@ -30,6 +32,7 @@ export const POST = route(async (req: Request) => {
 });
 
 export const GET = route(async (req: Request) => {
+  await enforcePersistentRateLimit(req, 'public_sanggah_track', 30, 60_000, 'Terlalu banyak permintaan pelacakan tiket. Tunggu 1 menit.');
   const { tiket } = pelacakan.parse(query(req));
   const data = await prisma.laporanSanggah.findUnique({ where: { kodeTiket: tiket }, select });
   if (!data) throw new ApiError(404, 'Tiket tidak ditemukan.');
