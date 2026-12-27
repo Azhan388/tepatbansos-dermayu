@@ -139,7 +139,7 @@ export function KksDigitalCard({
           boxShadow: 'var(--shadow-kks)',
         }}
       >
-        {/* Crisp subtle geometric architectural grid (Zero AI-Slop radial/linear gradients) */}
+        {/* Subtle geometric architectural grid */}
         <svg
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.07]"

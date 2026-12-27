@@ -10,3 +10,6 @@ prisma/*.db*
 next-env.d.ts
 /public/uploads/
 .vercel
+
+# Local Next.js agent file
+AGENTS.md

@@ -90,7 +90,7 @@
   .ok { --signal:var(--brand-lumbung); }
   .denied { --signal:var(--civic-denied); }
 
-  /* Anti-AI-Slop Editorial Ink Tags & High-Contrast Solid Stamps */
+  /* Editorial Ink Tags & High-Contrast Solid Stamps */
   .stamp {
     display:inline-flex; align-items:center; gap:7px; max-width:100%;
     color:var(--ink-primary); font-size:.825rem; font-weight:700;
