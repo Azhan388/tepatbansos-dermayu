@@ -58,7 +58,9 @@ export function route<T extends [Request, ...unknown[]]>(handler: (...args: T) =
         throw new ApiError(403, 'Origin tidak diizinkan.');
       response = await handler(...args);
     } catch (err) { response = failure(err); }
-    response.headers.set('Cache-Control', 'private, no-store');
+    if (!response.headers.has('Cache-Control')) {
+      response.headers.set('Cache-Control', 'private, no-store');
+    }
     return response;
   };
 }

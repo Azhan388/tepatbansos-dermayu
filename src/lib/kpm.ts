@@ -26,10 +26,14 @@ export const survei = z.strictObject({
   fotoRumahUrl: foto, catatanVerifikator: z.string().trim().max(2000).nullish(),
   statusVerifikasi: status.optional(),
 });
-export const perubahan = survei.partial().extend({alasan:z.string().trim().max(1000).optional()}).refine(v => Object.keys(v).length > 0, 'Tidak ada perubahan.');
+export const perubahan = survei.partial().extend({ alasan: z.string().trim().max(1000).optional() }).refine(v => Object.keys(v).length > 0, 'Tidak ada perubahan.');
 export const filter = z.strictObject({
-  kecamatanId: idParam.optional(), statusVerifikasi: status.optional(), q: z.string().trim().max(120).optional(),
+  kecamatanId: idParam.optional(),
+  statusVerifikasi: status.optional(),
+  q: z.string().trim().max(120).optional(),
   kategori: z.enum(['PRIORITAS_UTAMA', 'LAYAK', 'PERLU_VERIFIKASI', 'TIDAK_LAYAK']).optional(),
+  page: z.string().regex(/^[1-9]\d{0,4}$/).transform(Number).optional(),
+  limit: z.string().regex(/^[1-9]\d{0,2}$/).transform(Number).optional(),
 });
 
 export function cekAkses(wilayah: number | undefined, data: Partial<z.infer<typeof survei>>) {
@@ -41,6 +45,8 @@ export function cekAkses(wilayah: number | undefined, data: Partial<z.infer<type
 
 // Normalisasi kabupaten dan urutan seri harus sama di semua endpoint.
 export async function ranking() {
-  return hitungRankingSAW(await prisma.keluargaKPM.findMany({ orderBy: { id: 'asc' },
-    include: { kecamatan: { select: { nama: true } } } }));
+  return hitungRankingSAW(await prisma.keluargaKPM.findMany({
+    orderBy: { id: 'asc' },
+    include: { kecamatan: { select: { nama: true, latitude: true, longitude: true } } },
+  }));
 }

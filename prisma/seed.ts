@@ -253,7 +253,7 @@ async function main() {
         await eksekusiPos4Gate(
           tx,
           { id, kpmId, mccCode, nominal, merchantName, merchantLat, merchantLng, createdAt: waktu(i + 4) },
-          'Simulasi awal seed V2',
+          'Simulasi awal seed data',
         );
       }
     },
