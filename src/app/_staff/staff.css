@@ -1,24 +1,30 @@
 
 .staff .brand {font-size:1.15rem;letter-spacing:-.04em;font-weight:800;color:var(--brand-lumbung)}
 .staff .brand span {color:var(--accent-bata)}
-.staff nav a {display:flex;align-items:center;min-height:46px;padding:10px 12px;margin-bottom:6px;border-radius:6px;font-size:.925rem;font-weight:600}
+.staff nav a {display:flex;align-items:center;min-height:46px;padding:10px 14px;margin-bottom:6px;border-radius:12px;font-size:.925rem;font-weight:600;transition:background-color 160ms ease, color 160ms ease}
 .staff nav a:hover {background:var(--bg-subtle)}
-.staff nav [aria-current=page] {background:var(--brand-lumbung);color:var(--bg-surface)}
+.staff nav [aria-current=page] {background:var(--brand-lumbung);color:var(--bg-surface);box-shadow:0 2px 6px rgba(22,58,43,.18)}
 .staff nav [aria-current=page]:hover {background:var(--brand-lumbung-hover)}
 .staff h2 {font-weight:700;font-size:1.125rem;letter-spacing:-.015em}
-.staff dialog {background:var(--bg-surface);color:var(--ink-primary);border:1px solid var(--border-hairline)}
+.staff dialog {background:var(--bg-surface);color:var(--ink-primary);border:1px solid var(--border-hairline);border-radius:18px}
 .staff dialog::backdrop {background:var(--ink-primary);opacity:.45}
 .staff .drawer {margin:0;width:240px;height:100dvh;max-height:100dvh}
-.staff .detail {width:min(1040px,94vw);max-width:94vw;max-height:90dvh;margin:auto;border-radius:10px;padding:clamp(16px,3vw,28px);overflow-wrap:anywhere}
+.staff .detail {width:min(1040px,94vw);max-width:94vw;max-height:90dvh;margin:auto;border-radius:18px;padding:clamp(16px,3vw,28px);overflow-wrap:anywhere}
 .staff .ledger {overflow-x:auto;max-width:100%;overscroll-behavior-inline:contain}
 .staff table {width:100%;text-align:left;font-size:.875rem;white-space:nowrap}
 .staff :is(th,td) {border-top:1px solid var(--border-hairline);padding:12px 14px}
 .staff th {background:var(--bg-subtle);color:var(--ink-secondary);font-size:.8rem;font-weight:650}
 .staff tbody tr:hover {background:var(--bg-paper)}
-.staff .decision {--edge:var(--brand-lumbung);color:var(--edge);font-weight:700;padding:7px 12px;border:1px solid var(--edge);border-radius:2px;min-height:40px}
+.staff .decision {
+  --edge:var(--brand-lumbung);color:var(--edge);font-weight:700;padding:8px 14px;
+  border:1.5px solid var(--edge);border-radius:12px;min-height:42px;
+  background:var(--bg-surface);box-shadow:0 1px 3px rgba(23,22,20,.06);
+  transition:transform 130ms ease, background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
 .staff .decision:last-child {--edge:var(--civic-denied);margin-left:8px}
-.staff .decision:enabled:hover {background:var(--edge);color:var(--bg-surface)}
-.staff .decision:disabled {opacity:1;cursor:not-allowed;background:var(--bg-subtle);color:var(--ink-secondary);border-color:var(--border-strong)}
+.staff .decision:enabled:hover {background:var(--edge);color:var(--bg-surface);transform:translateY(-1px);box-shadow:0 4px 10px -3px rgba(23,22,20,.2)}
+.staff .decision:enabled:active {transform:scale(.975)}
+.staff .decision:disabled {opacity:1;cursor:not-allowed;background:var(--bg-subtle);color:var(--ink-secondary);border-color:var(--border-strong);box-shadow:none}
 @media(max-width:48rem){
   .staff .records :is(table,tbody,tr) {display:block;white-space:normal}
   .staff .records thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -31,7 +37,7 @@
   .staff .decision:last-child {margin-left:0}
 }
 .staff [aria-invalid=true] {border-color:var(--status-danger-text)}
-.staff [role=status] {color:var(--status-ok-text);padding:10px 14px;border-left:2px solid var(--brand-lumbung)}
+.staff [role=status] {color:var(--status-ok-text);padding:10px 14px;border-left:3px solid var(--brand-lumbung);border-radius:0 10px 10px 0}
 .staff :is(input,select,textarea,option,button) {font-variant-numeric:tabular-nums}
 .staff fieldset {min-inline-size:0}
 .staff select {text-overflow:ellipsis}
