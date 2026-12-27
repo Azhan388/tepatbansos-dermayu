@@ -5,56 +5,139 @@
   --civic-denied: #9B2226;
   --map-ochre: #C88A1E;
   --map-green: #2D6A4F;
-  /* Latar & Permukaan */
-  --bg-paper: #F6F4EF;           /* Latar utama halaman (Kertas Arsip Hangat) */
-  --bg-surface: #FFFFFF;         /* Kartu, tabel, modal, sidebar */
-  --bg-subtle: #EFECE4;          /* Header tabel, latar input, hover baris */
-  --border-hairline: #DDD8CE;    /* Garis tepi 1px utama */
-  --border-strong: #C5BEB1;      /* Garis fokus input / pembatas tegas */
+
+  /* Latar & Permukaan (Warm Editorial Civic-FinTech) */
+  --bg-paper: #F5F2EB;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EDE9DF;
+  --border-hairline: #DDD7CB;
+  --border-strong: #C2B9A9;
 
   /* Teks */
-  --ink-primary: #1C1B18;        /* Teks utama (Tinta Hangat) */
-  --ink-secondary: #5C5852;      /* Label, deskripsi, metadata */
-  --ink-muted: #847E75;          /* Placeholder & catatan kaki */
+  --ink-primary: #171614;
+  --ink-secondary: #57534C;
+  --ink-muted: #827B71;
 
   /* Brand & Aksen Indramayu */
-  --brand-lumbung: #1B4332;      /* Hijau Lumbung Tua (Tombol primer, navigasi aktif) */
-  --brand-lumbung-hover: #132E22;
-  --accent-bata: #B84A27;        /* Bata / Gedong Gincu (Sorotan data, aksi sekunder) */
-  --accent-bata-hover: #9A3B1E;
+  --brand-lumbung: #163A2B;
+  --brand-lumbung-hover: #0F291E;
+  --brand-lumbung-soft: #E8F2EC;
+  --accent-bata: #B84A27;
+  --accent-bata-hover: #96391C;
 
-  /* Semantik Status (Earthy & Muted — Hanya untuk Badge, Peta, Alert) */
-  --status-danger-text: #8C2D19;     /* Prioritas Utama / Miskin Ekstrem / Sanggah */
-  --status-danger-bg: #FBECE8;
-  --status-danger-border: #E8C2B8;
+  /* Semantik Status */
+  --status-danger-text: #8C2318;
+  --status-danger-bg: #FDF0ED;
+  --status-danger-border: #EAC4BC;
 
-  --status-warn-text: #7C4A03;       /* Perlu Verifikasi / Rentan */
-  --status-warn-bg: #FAF2DC;
-  --status-warn-border: #E6D19A;
+  --status-warn-text: #7A4B06;
+  --status-warn-bg: #FBF4DF;
+  --status-warn-border: #E7D29B;
 
-  --status-ok-text: #1B4D36;         /* Layak / Terverifikasi */
-  --status-ok-bg: #EAF4EE;
-  --status-ok-border: #BDD8C7;
+  --status-ok-text: #164A33;
+  --status-ok-bg: #E8F4ED;
+  --status-ok-border: #B8D8C5;
 
-  --status-neutral-text: #4A4741;    /* Tidak Layak / Ditolak */
-  --status-neutral-bg: #EFEDE8;
-  --status-neutral-border: #D4D0C7;
+  --status-neutral-text: #4A4640;
+  --status-neutral-bg: #EFECE6;
+  --status-neutral-border: #D5CFC4;
+
+  /* Elevation tinted toward warm parchment */
+  --shadow-card: 0 1px 2px rgba(23, 22, 20, 0.04), 0 4px 16px -4px rgba(23, 22, 20, 0.06);
+  --shadow-card-hover: 0 2px 4px rgba(23, 22, 20, 0.05), 0 12px 28px -8px rgba(22, 58, 43, 0.12);
+  --shadow-kks: 0 18px 40px -12px rgba(15, 41, 30, 0.42), 0 4px 12px -2px rgba(15, 41, 30, 0.2);
 }
 
-/* Keep digits in mixed text (labels, validation, addresses) on the same grid. */
 @font-face {
-  font-family:'Plex Digits';
-  src:url('@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2') format('woff2');
-  unicode-range:U+0030-0039;
-  font-display:swap;
+  font-family: 'Plex Digits';
+  src: url('@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0030-0039;
+  font-display: swap;
 }
-body {font-family:'Plex Digits','Plus Jakarta Sans Variable',sans-serif; font-variant-numeric:tabular-nums;}
-.font-mono {font-family:'IBM Plex Mono',monospace; font-variant-numeric:tabular-nums;}
-.portal { overflow-wrap:anywhere; }
-.portal .font-mono::placeholder { font-family:inherit; font-variant-numeric:tabular-nums; }
+
+body {
+  font-family: 'Plex Digits', 'Plus Jakarta Sans Variable', sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.portal {
+  overflow-wrap: anywhere;
+}
+
+.portal .font-mono::placeholder {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus visibility rule */
+:focus-visible {
+  outline: 2px solid var(--brand-lumbung);
+  outline-offset: 2px;
+}
+
+/* Shimmer skeleton */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: #E8E3D9;
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+    background: #E8E3D9;
+  }
+}
+
+/* Elevated civic card */
+.civic-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.civic-card-interactive:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--border-strong);
+}
+
+/* Clean horizontal scroll strip for mobile tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tactile button press */
+.btn-tactile {
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, box-shadow 180ms ease;
+}
+.btn-tactile:active:not(:disabled) {
+  transform: scale(0.97);
+}
 
 @theme inline {
-  --color-*: initial;
   --color-paper: var(--bg-paper);
   --color-bg-surface: var(--bg-surface);
   --color-bg-subtle: var(--bg-subtle);
@@ -81,4 +164,12 @@ body {font-family:'Plex Digits','Plus Jakarta Sans Variable',sans-serif; font-va
   --color-status-neutral-border: var(--status-neutral-border);
   --font-sans: "Plus Jakarta Sans Variable", sans-serif;
   --font-mono: "IBM Plex Mono", monospace;
+}
+
+@keyframes studio-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+.animate-studio-slide {
+  animation: studio-slide 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
