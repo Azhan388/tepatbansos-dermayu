@@ -7,7 +7,9 @@
   <a href="https://tepatbansos-indramayu.vercel.app/peta">Peta 31 Kecamatan</a> ·
   <a href="https://tepatbansos-indramayu.vercel.app/kasir">Terminal Kasir QR</a> ·
   <a href="https://tepatbansos-indramayu.vercel.app/verifikasi-audit">Verifikasi Audit Publik</a> ·
-  <a href="https://sepolia.basescan.org/tx/0x7036cd3dfc5b7bf5dd4f6c3632c66d3fd2acfd152eb60d0c05d69d1324828a0c">Bukti BaseScan #76893574</a>
+  <a href="https://youtu.be/osLXmp01dSQ">Video Demo (YouTube)</a>
+  ·
+  <a href="https://sepolia.basescan.org/tx/0xe2cac4b47f3f001a97b3b9162186c94230cd31b2c3f9a5f8c4a9c269a5d7aef5">Bukti BaseScan Testnet #77706949</a>
 </p>
 
 **TepatBansos Dermayu** adalah aplikasi web untuk mengelola penyaluran bantuan sosial di Kabupaten Indramayu, Jawa Barat. Sistem ini dikembangkan untuk **IT Competition 2026** oleh HIMATIF Politeknik Negeri Indramayu pada cabang **Web Development** dengan tema *"Empowering Innovation Through Technology"* dan subtema **Pelayanan Publik**.
@@ -80,11 +82,11 @@ Seluruh tangkapan layar berikut diambil langsung dari deployment produksi aktif 
   <tr>
     <td width="50%">
       <img src="./docs/assets/screenshots/07-verifikasi-audit-onchain.png" alt="Halaman Verifikasi Audit Publik Cocok 100 Persen" width="100%" />
-      <br /><strong>7. Verifikasi Audit Publik 1-Klik</strong>: Pengecekan otomatis 31/31 rantai hash lokal terhadap Merkle Root Base Sepolia Blok #76893574.
+      <br /><strong>7. Verifikasi Audit Publik 1-Klik</strong>: Pengecekan otomatis 37/37 rantai hash lokal terhadap Merkle Root Base Sepolia testnet Blok #77706949.
     </td>
     <td width="50%">
       <img src="./docs/assets/screenshots/08-basesepolia-block-76893574.png" alt="Bukti Transaksi Base Sepolia Block 76893574" width="100%" />
-      <br /><strong>8. Bukti On-Chain Base Sepolia</strong>: Transaksi anchor permanen berstatus Success pada Blok #76893574 tanpa memuat NIK atau nama warga.
+      <br /><strong>8. Bukti On-Chain Base Sepolia</strong>: Bukti snapshot transaksi anchor awal pada Blok #76893574; live web telah di-re-anchor ke Blok #77706949 (37/37 catatan valid, testnet) tanpa memuat NIK atau nama warga.
     </td>
   </tr>
 </table>
@@ -307,7 +309,7 @@ Warga dan auditor tidak memerlukan akun untuk membuka `/`, `/peta`, `/sanggah`, 
 
 Sebagai bahan evaluasi objektif dewan juri, berikut status nyata setiap integrasi pada rilis saat ini:
 
-- **Live terverifikasi:** Database PostgreSQL, pemeringkatan SAW + DTSEN 2026, peta 31 kecamatan dengan Edge Cache, ekspor `.xlsx` 2 sheet, terminal kasir QR `/kasir`, serta **anchor transaksi on-chain Base Sepolia** (`chainId: 84532`, Blok **`#76893574`**, **`31/31`** catatan valid, Merkle Root `2c9efc5b1b82dcd2afe7e96251b1e125e6a0ba09fcc082b9e4fcc01c61435781`, tx hash `0x7036cd3dfc5b7bf5dd4f6c3632c66d3fd2acfd152eb60d0c05d69d1324828a0c`).
+- **Live terverifikasi:** Database PostgreSQL, pemeringkatan SAW + DTSEN 2026, peta 31 kecamatan dengan Edge Cache, ekspor `.xlsx` 2 sheet, terminal kasir QR `/kasir`, video demo lengkap (`https://youtu.be/osLXmp01dSQ`, durasi 5 menit 23 detik), serta **anchor transaksi on-chain Base Sepolia testnet** (`chainId: 84532`, Blok **`#77706949`**, **`37/37`** catatan valid, Merkle Root `414c3ffc5d286688eae1a058d4745af3da1cb18ae1f175b52dbf4a241be70bce`, tx hash `0xe2cac4b47f3f001a97b3b9162186c94230cd31b2c3f9a5f8c4a9c269a5d7aef5`).
 - **Simulasi / prototipe terarah:** Pengujian transaksi Kartu KKS 4 gerbang (MCC 6011/7995, geo-fence 25 km, velocity, dan auto-freeze) berjalan pada mesin validasi server nyata menggunakan data kartu simulasi, belum terhubung ke jaringan EDC bank Himbara atau switch QRIS nasional. Basis data penduduk berisi 54 KK sampel representatif, belum terhubung ke API langsung Dukcapil atau DTSEN Kemensos.
 
 ## Potensi Pengembangan Nasional
